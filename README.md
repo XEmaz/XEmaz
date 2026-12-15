@@ -43,11 +43,11 @@ A beginner-friendly project exploring IPA installation workflows on iPhone and i
 ### [FilzaJailedDS — SSV Bypass](https://github.com/XEmaz/FilzaJailedDS-SSV-Bypass) <img src="https://img.shields.io/github/stars/XEmaz/FilzaJailedDS-SSV-Bypass?style=flat-square&color=22d3ee&labelColor=0b0f14&label=STARS" alt="Stars" />
 Experimental, upstream-based work on the darksword exploit implementation on Filza Escaped
 
-### [ShortOS](https://github.com/nexus-hub10/ShortOS) <img src="https://img.shields.io/github/stars/nexus-hub10/ShortOS?style=flat-square&color=22d3ee&labelColor=0b0f14&label=STARS" alt="Stars" />
-An experimental mini operating-system built entirely with Apple Shortcuts
-
 ### [NFC-Checker](https://github.com/XEmaz/NFC-Checker) <img src="https://img.shields.io/github/stars/XEmaz/NFC-Checker?style=flat-square&color=22d3ee&labelColor=0b0f14&label=STARS" alt="Stars" />
 A Flipper Zero app to compare real NFC tags with emulated copy of themselves like a real-world NFC reader would
+
+### [ShortOS](https://github.com/nexus-hub10/ShortOS) <img src="https://img.shields.io/github/stars/nexus-hub10/ShortOS?style=flat-square&color=22d3ee&labelColor=0b0f14&label=STARS" alt="Stars" />
+An experimental mini operating-system built entirely with Apple Shortcuts
 
 ## `Find me`
 
